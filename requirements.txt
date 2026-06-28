@@ -1,0 +1,5 @@
+gymnasium
+numpy
+matplotlib #plotting graphs
+pygame #to run the simulation
+torch #for the dqn agent development
